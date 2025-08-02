@@ -1,0 +1,2 @@
+# HumanLearningMachine
+Yapay Zeka Öğrenme 
